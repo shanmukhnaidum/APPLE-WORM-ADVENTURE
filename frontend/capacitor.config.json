@@ -1,0 +1,8 @@
+{
+  "appId": "com.appleworm.adventure",
+  "appName": "Apple Worm Adventure",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http"
+  }
+}
