@@ -162,7 +162,8 @@ Open the local URL displayed by Vite in your browser.
 
 ## 👨‍💻 Developer
 
-**Developed by:** Shanmukh Naidum
+**Developed by:** Shanmukh Naidu majji
+
 
 **Project:** Apple Worm Adventure
 
